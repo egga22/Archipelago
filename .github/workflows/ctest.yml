@@ -3,6 +3,7 @@
 name: ctest
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - '**.cc?'
@@ -12,7 +13,7 @@ on:
       - '**.hpp'
       - '**.hxx'
       - '**/CMakeLists.txt'
-      - '.github/workflows/ctest.yml'
+      - '!test/**'
   pull_request:
     paths:
       - '**.cc?'
@@ -22,7 +23,7 @@ on:
       - '**.hpp'
       - '**.hxx'
       - '**/CMakeLists.txt'
-      - '.github/workflows/ctest.yml'
+      - '!test/**'
 
 permissions: {}
 
